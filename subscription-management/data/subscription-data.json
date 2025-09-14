@@ -1,0 +1,280 @@
+{
+  "customers": [
+    {
+      "CustomerID": "1757786632425qmlu3",
+      "Name": "Bhavarth Bhatt",
+      "Email": "bhavbatt@gmail.com",
+      "Phone": "7322227123",
+      "CreatedDate": "2025-09-13T18:03:52.425Z"
+    },
+    {
+      "CustomerID": "1757787178934smysz",
+      "Name": "Alkesh",
+      "Email": "alk@home.com",
+      "Phone": "2123331282",
+      "CreatedDate": "2025-09-13T18:12:58.934Z"
+    },
+    {
+      "CustomerID": "17577871928441mpk4",
+      "Name": "Nehal",
+      "Email": "nehal@home.com",
+      "Phone": "7773636252",
+      "CreatedDate": "2025-09-13T18:13:12.844Z"
+    },
+    {
+      "CustomerID": "1757791846114814ce",
+      "Name": "Harshad Patel",
+      "Email": "hrp@gmail.com",
+      "Phone": "7322226656",
+      "CreatedDate": "2025-09-13T19:30:46.114Z"
+    }
+  ],
+  "subscriptions": [
+    {
+      "SubscriptionID": "1757787232923b9sf2",
+      "CustomerID": "1757787178934smysz",
+      "ServiceName": "Gold",
+      "StartDate": "2025-09-13",
+      "ExpirationDate": "2026-09-12",
+      "AmountPaid": 110,
+      "Status": "active",
+      "VendorID": "17577866608635vx0s",
+      "VendorServiceName": "GOLDTV",
+      "CreditsUsed": 12,
+      "Notes": "",
+      "CreatedDate": "2025-09-13T18:13:52.923Z"
+    },
+    {
+      "SubscriptionID": "1757791157108o7ftm",
+      "CustomerID": "1757786632425qmlu3",
+      "ServiceName": "IT App Services",
+      "StartDate": "2025-03-10",
+      "ExpirationDate": "2030-03-09",
+      "AmountPaid": 350,
+      "Status": "active",
+      "VendorID": "17577866608635vx0s",
+      "VendorServiceName": "SMART4K",
+      "CreditsUsed": 60,
+      "Notes": "5 years subscription",
+      "Classification": "living room",
+      "CreatedDate": "2025-09-13T19:19:17.109Z"
+    },
+    {
+      "SubscriptionID": "1757791317586vpk36",
+      "CustomerID": "17577871928441mpk4",
+      "ServiceName": "IT App Services",
+      "StartDate": "2025-09-13",
+      "ExpirationDate": "2026-09-12",
+      "AmountPaid": 110,
+      "Status": "active",
+      "VendorID": "1757786671914nejk7",
+      "VendorServiceName": "JIOTV",
+      "CreditsUsed": 12,
+      "Notes": "",
+      "Classification": "Trenton Store",
+      "CreatedDate": "2025-09-13T19:21:57.586Z"
+    },
+    {
+      "SubscriptionID": "1757791743394944dx",
+      "CustomerID": "1757787178934smysz",
+      "ServiceName": "IT App Services",
+      "StartDate": "2025-09-13",
+      "ExpirationDate": "2026-09-12",
+      "AmountPaid": 110,
+      "Status": "active",
+      "VendorID": "17577866608635vx0s",
+      "VendorServiceName": "SMART4K",
+      "CreditsUsed": 12,
+      "Notes": "",
+      "Classification": "Bed Room Firestick",
+      "CreatedDate": "2025-09-13T19:29:03.394Z"
+    },
+    {
+      "SubscriptionID": "1757791892632c294q",
+      "CustomerID": "1757791846114814ce",
+      "ServiceName": "IT App Services",
+      "StartDate": "2024-09-16",
+      "ExpirationDate": "2025-09-15",
+      "AmountPaid": 120,
+      "Status": "active",
+      "VendorID": "1757786671914nejk7",
+      "VendorServiceName": "JIOTV",
+      "CreditsUsed": 12,
+      "Notes": "",
+      "Classification": "living room",
+      "CreatedDate": "2025-09-13T19:31:32.632Z"
+    }
+  ],
+  "payments": [],
+  "vendors": [
+    {
+      "VendorID": "17577866608635vx0s",
+      "Name": "RubyIPTV-Jaimin",
+      "ContactEmail": "global@abc.com",
+      "ContactPhone": "",
+      "Description": "",
+      "CreatedDate": "2025-09-13T18:04:20.863Z"
+    },
+    {
+      "VendorID": "1757786671914nejk7",
+      "Name": "Pavan",
+      "ContactEmail": "pavan@abc.com",
+      "ContactPhone": "",
+      "Description": "",
+      "CreatedDate": "2025-09-13T18:04:31.914Z"
+    }
+  ],
+  "vendor_transactions": [
+    {
+      "TransactionID": "17577867724935m033",
+      "VendorID": "17577866608635vx0s",
+      "ServiceName": "GOLDTV",
+      "PurchaseDate": "2025-09-04",
+      "PriceUSD": 1560,
+      "Credits": 400,
+      "Notes": "4.7 cad = 3.9 USD",
+      "CreatedDate": "2025-09-13T18:06:12.493Z"
+    },
+    {
+      "TransactionID": "1757786843368z2z1c",
+      "VendorID": "17577866608635vx0s",
+      "ServiceName": "SMART4K",
+      "PurchaseDate": "2025-09-13",
+      "PriceUSD": 2530,
+      "Credits": 1000,
+      "Notes": "3.5 CAD = 2.53 USD",
+      "CreatedDate": "2025-09-13T18:07:23.368Z"
+    },
+    {
+      "TransactionID": "1757786890419nv6vb",
+      "VendorID": "17577866608635vx0s",
+      "ServiceName": "GLOTV",
+      "PurchaseDate": "2025-09-13",
+      "PriceUSD": 1445,
+      "Credits": 500,
+      "Notes": "4 CAD = 2.89 USD",
+      "CreatedDate": "2025-09-13T18:08:10.419Z"
+    },
+    {
+      "TransactionID": "1757787116688m3u0e",
+      "VendorID": "1757786671914nejk7",
+      "ServiceName": "JIOTV",
+      "PurchaseDate": "2025-09-13",
+      "PriceUSD": 779.47,
+      "Credits": 300,
+      "Notes": "1080 CAD = 779.47 USD",
+      "CreatedDate": "2025-09-13T18:11:56.688Z"
+    }
+  ],
+  "vendor_services": [
+    {
+      "ServiceID": "1757786688151wwfwe",
+      "VendorID": "17577866608635vx0s",
+      "ServiceName": "GOLDTV",
+      "Description": "GOLD IPTV",
+      "CreatedDate": "2025-09-13T18:04:48.151Z"
+    },
+    {
+      "ServiceID": "1757786703246hpngi",
+      "VendorID": "17577866608635vx0s",
+      "ServiceName": "SMART4K",
+      "Description": "SMART4K",
+      "CreatedDate": "2025-09-13T18:05:03.246Z"
+    },
+    {
+      "ServiceID": "1757786726868esey1",
+      "VendorID": "17577866608635vx0s",
+      "ServiceName": "GLOTV",
+      "Description": "GLO TV",
+      "CreatedDate": "2025-09-13T18:05:26.868Z"
+    },
+    {
+      "ServiceID": "1757786739076eip2x",
+      "VendorID": "1757786671914nejk7",
+      "ServiceName": "JIOTV",
+      "Description": "JIO TV",
+      "CreatedDate": "2025-09-13T18:05:39.076Z"
+    }
+  ],
+  "credit_balances": [
+    {
+      "BalanceID": "1757786772493snl90",
+      "VendorID": "17577866608635vx0s",
+      "ServiceName": "GOLDTV",
+      "RemainingCredits": 388,
+      "TotalPurchased": 400,
+      "TotalUsed": 12,
+      "LastUpdated": "2025-09-13T18:13:52.923Z"
+    },
+    {
+      "BalanceID": "1757786843369akkaz",
+      "VendorID": "17577866608635vx0s",
+      "ServiceName": "SMART4K",
+      "RemainingCredits": 928,
+      "TotalPurchased": 1000,
+      "TotalUsed": 72,
+      "LastUpdated": "2025-09-13T19:29:03.394Z"
+    },
+    {
+      "BalanceID": "1757786890419a5c2r",
+      "VendorID": "17577866608635vx0s",
+      "ServiceName": "GLOTV",
+      "RemainingCredits": 500,
+      "TotalPurchased": 500,
+      "TotalUsed": 0,
+      "LastUpdated": "2025-09-13T18:08:10.419Z"
+    },
+    {
+      "BalanceID": "1757787116688bd3v3",
+      "VendorID": "1757786671914nejk7",
+      "ServiceName": "JIOTV",
+      "RemainingCredits": 276,
+      "TotalPurchased": 300,
+      "TotalUsed": 24,
+      "LastUpdated": "2025-09-13T19:31:32.632Z"
+    }
+  ],
+  "credit_usage": [
+    {
+      "UsageID": "1757787232923mbf1x",
+      "VendorID": "17577866608635vx0s",
+      "ServiceName": "GOLDTV",
+      "SubscriptionID": "1757787232923b9sf2",
+      "CreditsUsed": 12,
+      "UsageDate": "2025-09-13T18:13:52.923Z"
+    },
+    {
+      "UsageID": "1757791157109w0hcd",
+      "VendorID": "17577866608635vx0s",
+      "ServiceName": "SMART4K",
+      "SubscriptionID": "1757791157108o7ftm",
+      "CreditsUsed": 60,
+      "UsageDate": "2025-09-13T19:19:17.109Z"
+    },
+    {
+      "UsageID": "1757791317586766gt",
+      "VendorID": "1757786671914nejk7",
+      "ServiceName": "JIOTV",
+      "SubscriptionID": "1757791317586vpk36",
+      "CreditsUsed": 12,
+      "UsageDate": "2025-09-13T19:21:57.586Z"
+    },
+    {
+      "UsageID": "1757791743394jcxab",
+      "VendorID": "17577866608635vx0s",
+      "ServiceName": "SMART4K",
+      "SubscriptionID": "1757791743394944dx",
+      "CreditsUsed": 12,
+      "UsageDate": "2025-09-13T19:29:03.394Z"
+    },
+    {
+      "UsageID": "1757791892632pjftq",
+      "VendorID": "1757786671914nejk7",
+      "ServiceName": "JIOTV",
+      "SubscriptionID": "1757791892632c294q",
+      "CreditsUsed": 12,
+      "UsageDate": "2025-09-13T19:31:32.632Z"
+    }
+  ],
+  "businessTransactions": []
+}

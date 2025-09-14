@@ -1,0 +1,169 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Services Credit Management</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>💳 IT Services Credit Management</h1>
+            <p>Track credits, manage vendors, and monitor profit margins</p>
+        </div>
+
+        <div id="statsGrid" class="stats-grid"></div>
+
+        <nav id="navigation" class="nav"></nav>
+
+        <!-- Dashboard Section -->
+        <div id="home" class="section active">
+            <div id="subscriptionsList"></div>
+        </div>
+
+        <!-- P&L Statement Section -->
+        <div id="pnl" class="section">
+            <h2>📈 Profit & Loss Statement</h2>
+            <div class="tab-buttons">
+                <button class="tab-button active" onclick="PNLModule.showTab('monthly')">📅 Monthly</button>
+                <button class="tab-button" onclick="PNLModule.showTab('yearly')">📆 Yearly</button>
+            </div>
+
+            <div id="monthly" class="tab-content active">
+                <h3>Monthly P&L Analysis</h3>
+                <form onsubmit="PNLModule.loadMonthly(event)" class="form-container">
+                    <div class="two-column">
+                        <div class="form-group">
+                            <label>📅 Select Month:</label>
+                            <select id="selectMonth" required></select>
+                        </div>
+                        <div class="form-group">
+                            <label>📆 Select Year:</label>
+                            <select id="selectYear" required></select>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn">📊 Load Monthly P&L</button>
+                </form>
+                <div id="monthlyPLResult"></div>
+            </div>
+
+            <div id="yearly" class="tab-content">
+                <h3>Yearly P&L Analysis</h3>
+                <form onsubmit="PNLModule.loadYearly(event)" class="form-container">
+                    <div class="form-group">
+                        <label>📆 Select Year:</label>
+                        <select id="selectYearOnly" required></select>
+                    </div>
+                    <button type="submit" class="btn">📊 Load Yearly P&L</button>
+                </form>
+                <div id="yearlyPLResult"></div>
+            </div>
+        </div>
+
+        <!-- Credit Balances Section -->
+        <div id="creditBalances" class="section">
+            <h2>💳 Credit Balances by Vendor</h2>
+            <div id="creditBalancesList"></div>
+        </div>
+
+        <!-- Customer View Section -->
+        <div id="customerView" class="section">
+            <h2>👤 Customer View & Receipts</h2>
+            <div class="form-group">
+                <label>Select Customer:</label>
+                <select id="customerViewSelect" onchange="CustomerModule.loadTransactions()">
+                    <option value="">Choose a customer to view transactions...</option>
+                </select>
+            </div>
+            <div id="customerTransactionsList"></div>
+        </div>
+
+        <!-- Add Customer Section -->
+        <div id="addCustomer" class="section">
+            <h2>➕ Add New Customer</h2>
+            <form onsubmit="CustomerModule.add(event)" class="form-container">
+                <div class="form-group">
+                    <label>👤 Customer Name:</label>
+                    <input type="text" id="customerName" required>
+                </div>
+                <div class="form-group">
+                    <label>📧 Email Address:</label>
+                    <input type="email" id="customerEmail" required>
+                </div>
+                <div class="form-group">
+                    <label>📱 Phone Number:</label>
+                    <input type="text" id="customerPhone">
+                </div>
+                <button type="submit" class="btn">Add Customer</button>
+            </form>
+            <div id="customerMessage"></div>
+        </div>
+
+        <!-- Add Subscription Section -->
+        <div id="addSubscription" class="section">
+            <h2>📝 Add New Subscription</h2>
+            <form onsubmit="SubscriptionModule.add(event)" class="form-container">
+                <div class="form-group">
+                    <label>👤 Select Customer:</label>
+                    <select id="subscriptionCustomer" required></select>
+                </div>
+                <div class="form-group">
+                    <label>🔧 Service Name:</label>
+                    <input type="text" id="subscriptionService" value="IT App Services" readonly>
+                </div>
+                <div class="form-group">
+                    <label>📍 Classification (Room/Location):</label>
+                    <input type="text" id="subscriptionClassification" placeholder="e.g., Room 1, Office A" required>
+                </div>
+                <div class="form-group">
+                    <label>🏭 Vendor:</label>
+                    <select id="subscriptionVendor" onchange="SubscriptionModule.loadVendorServices()"></select>
+                </div>
+                <div class="form-group">
+                    <label>🔧 Vendor Service:</label>
+                    <select id="subscriptionVendorService" onchange="SubscriptionModule.checkCredits()"></select>
+                </div>
+                <div class="form-group">
+                    <label>📅 Start Date:</label>
+                    <input type="date" id="subscriptionStartDate" required onchange="SubscriptionModule.calculateExpiration()">
+                </div>
+                <div class="form-group">
+                    <label>📊 Credits to Use:</label>
+                    <input type="number" id="subscriptionCredits" required min="1" onchange="SubscriptionModule.calculateExpiration(); SubscriptionModule.checkCredits();">
+                </div>
+                <div class="form-group">
+                    <label>⏰ Expiration Date:</label>
+                    <input type="date" id="subscriptionExpDate" readonly>
+                </div>
+                <div id="creditAvailabilityCheck"></div>
+                <div class="form-group">
+                    <label>💰 Amount Paid ($):</label>
+                    <input type="number" step="0.01" id="subscriptionAmount" required min="0">
+                </div>
+                <div class="form-group">
+                    <label>📝 Notes:</label>
+                    <textarea id="subscriptionNotes" placeholder="Add notes"></textarea>
+                </div>
+                <div class="form-group">
+                    <label>📊 Status:</label>
+                    <select id="subscriptionStatus" required>
+                        <option value="active">✅ Active</option>
+                        <option value="expired">❌ Expired</option>
+                        <option value="cancelled">🚫 Cancelled</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn">Add Subscription & Use Credits</button>
+            </form>
+            <div id="subscriptionMessage"></div>
+        </div>
+
+        <!-- Other sections continue with similar structure... -->
+        <!-- Vendors, Business Management, Transaction History, etc. -->
+
+    </div>
+
+    <!-- Load JavaScript modules -->
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

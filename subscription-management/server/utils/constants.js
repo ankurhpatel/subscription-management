@@ -1,0 +1,39 @@
+const HTTP_STATUS = {
+    OK: 200,
+    CREATED: 201,
+    BAD_REQUEST: 400,
+    UNAUTHORIZED: 401,
+    FORBIDDEN: 403,
+    NOT_FOUND: 404,
+    INTERNAL_SERVER_ERROR: 500
+};
+
+const SUBSCRIPTION_STATUS = {
+    ACTIVE: 'active',
+    EXPIRED: 'expired',
+    CANCELLED: 'cancelled'
+};
+
+const BUSINESS_TRANSACTION_TYPES = {
+    ADD: 'add',
+    WITHDRAW: 'withdraw'
+};
+
+const DEFAULT_SERVICE_NAME = 'IT App Services';
+
+const LOW_CREDIT_THRESHOLD = 10;
+
+const DATE_FORMATS = {
+    ISO: 'YYYY-MM-DD',
+    DISPLAY: 'MM/DD/YYYY',
+    TIMESTAMP: 'YYYY-MM-DD HH:mm:ss'
+};
+
+module.exports = {
+    HTTP_STATUS,
+    SUBSCRIPTION_STATUS,
+    BUSINESS_TRANSACTION_TYPES,
+    DEFAULT_SERVICE_NAME,
+    LOW_CREDIT_THRESHOLD,
+    DATE_FORMATS
+};
